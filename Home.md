@@ -12,6 +12,8 @@ For more information regarding the sensor, please visit the provided datasheet o
 
 The PIR Motion Sensor can very easily find false positives. If a heat wave passes through or some body heat lingers, the sensor may detect motion that is not there.
 
+Project:
+
 The actual project itself is actually pretty simple: an LED and the sensor hooked up to an Arduino R3 board. The goal of the project is mostly just to make sure that the sensor is working properly as these sensors can be very touchy.
 
 Here's how to wire a PIR Motion Sensor to an Arduino: 
