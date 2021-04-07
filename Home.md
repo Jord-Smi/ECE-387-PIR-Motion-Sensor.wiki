@@ -1,4 +1,4 @@
-Welcome to the ECE-387-PIR-Motion-Sensor wiki!
+![](https://github.com/Jord-Smi/ECE-387-PIR-Motion-Sensor/blob/main/PIR%20Motion%20Sensor%20Images/SensorCircuit.png)Welcome to the ECE-387-PIR-Motion-Sensor wiki!
 This is a simple project using a PIR Motion Sensor and an LED.
 
 What is a PIR Motion Sensor? Well, as the name implies, it is a sensor that detects motion. The PIR in PIR Motion Sensor is actually a shortening for passive infrared. The PIR Motion Sensor uses heat to determine whether or not there has been motion. If someone enters and exits the sensors range, then that means that there has been a change in the amount of heat the sensor has been detecting in that range. That change in heat tells the sensor that there has been motion.
