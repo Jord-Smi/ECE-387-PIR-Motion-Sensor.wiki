@@ -11,3 +11,6 @@ About the sensor:
 For more information regarding the sensor, please visit the provided datasheet on the code page.
 
 The PIR Motion Sensor can very easily find false positives. If a heat wave passes through or some body heat lingers, the sensor may detect motion that is not there.
+
+Demonstration of a PIR Motion Sensor working properly, the light turns on and off as it should: https://www.youtube.com/watch?v=fFBMCnJwx88 
+This motion sensor has the previously mentioned adjustable settings where the timer is set as low as it will go (counterclockwise) and the sensitivity is set as high as it will go (clockwise).
